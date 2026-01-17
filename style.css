@@ -1,0 +1,108 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #e0f2f1 0%, #b2ebf2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* App Container (Mobile Width) */
+.app-container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 30px;
+    padding: 30px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+header h1 {
+    color: #0277bd;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+/* Cards Styling */
+.card {
+    background: #f8fdff;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #e1f5fe;
+}
+
+.stats-card {
+    background: linear-gradient(to bottom, #03a9f4, #0288d1);
+    color: white;
+}
+
+/* Water Circle Visual */
+.water-circle {
+    width: 120px;
+    height: 120px;
+    border: 4px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    margin: 15px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.1);
+    font-weight: 600;
+}
+
+/* Input Fields */
+.input-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    color: #546e7a;
+    margin-bottom: 5px;
+    margin-left: 5px;
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 12px;
+    border: 2px solid #e1f5fe;
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+input[type="number"]:focus {
+    border-color: #03a9f4;
+}
+
+/* Button Styling */
+.btn-primary {
+    width: 100%;
+    background: #0288d1;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(2, 136, 209, 0.3);
+    transition: 0.3s;
+}
+
+.btn-primary:active {
+    transform: scale(0.98);
+}
